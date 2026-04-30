@@ -61,7 +61,7 @@ Built as production-grade portfolio project with modular structure and Docker su
 📍 Based in Barcelona, Spain  
 🌐 Open to remote work and international opportunities
 
-[LinkedIn](#) | [Email](mailto:your.email@example.com)
+[LinkedIn](https://www.linkedin.com/in/daniel-ruiz-jim%C3%A9nez/) | [Email](mailto:daniel.huntik.ruiz@gmail.com)
 
 ---
 
